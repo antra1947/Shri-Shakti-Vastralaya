@@ -1,0 +1,126 @@
+.profile-page { background: var(--cream); }
+
+.profile-guest {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+  gap: 1rem;
+  text-align: center;
+}
+.profile-guest-logo {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--maroon), var(--maroon-light));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: var(--gold-light);
+  font-family: 'Noto Sans Devanagari', serif;
+}
+.profile-guest h2 { font-family: var(--font-heading); color: var(--maroon); }
+.profile-guest p { color: var(--text-muted); font-size: 0.9rem; }
+.profile-guest .btn { max-width: 300px; }
+
+.profile-header {
+  background: linear-gradient(135deg, var(--maroon-dark), var(--maroon));
+  padding: 1.5rem 1.25rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  border: 2px solid rgba(201,168,76,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gold-light);
+  flex-shrink: 0;
+  font-family: var(--font-heading);
+}
+.profile-info { flex: 1; }
+.profile-name { font-family: var(--font-heading); font-size: 1.1rem; color: white; }
+.profile-email { font-size: 0.8rem; color: rgba(255,255,255,0.7); margin-top: 0.1rem; }
+.profile-phone { font-size: 0.8rem; color: rgba(255,255,255,0.7); }
+.edit-profile-btn { font-size: 0.78rem; color: var(--gold-light); background: none; border: none; cursor: pointer; font-weight: 600; margin-top: 0.4rem; padding: 0; }
+
+.profile-edit { display: flex; flex-direction: column; gap: 0.4rem; }
+.profile-edit input { background: rgba(255,255,255,0.15); border-color: rgba(255,255,255,0.3); color: white; padding: 0.4rem 0.75rem; min-height: auto; font-size: 0.9rem; border-radius: 8px; }
+.profile-edit input::placeholder { color: rgba(255,255,255,0.5); }
+.profile-edit-actions { display: flex; gap: 0.5rem; margin-top: 0.3rem; }
+
+.admin-badge-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  background: var(--ivory);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--maroon);
+}
+.admin-link { margin-left: auto; font-size: 0.82rem; color: var(--maroon); font-weight: 700; }
+
+.profile-section { margin-bottom: 0.5rem; }
+.profile-section-title { font-size: 0.75rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; padding: 0.75rem 1.25rem 0.4rem; }
+
+.profile-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  background: var(--white);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+  transition: background var(--transition);
+  cursor: pointer;
+  border: none;
+  width: 100%;
+  text-align: left;
+}
+.profile-menu-item:hover { background: var(--ivory); }
+.menu-icon { color: var(--maroon); flex-shrink: 0; }
+.menu-text { flex: 1; display: flex; flex-direction: column; }
+.menu-label { font-size: 0.9rem; color: var(--text-primary); font-weight: 500; }
+.menu-desc { font-size: 0.75rem; color: var(--text-muted); }
+.menu-arrow { color: var(--text-muted); flex-shrink: 0; }
+
+.qr-review-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: linear-gradient(135deg, var(--ivory), var(--beige));
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  margin: 0 1rem;
+  text-decoration: none;
+}
+.qr-title { font-size: 0.9rem; font-weight: 600; color: var(--maroon); }
+.qr-desc { font-size: 0.75rem; color: var(--text-muted); }
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+  background: var(--white);
+  border: none;
+  border-top: 1px solid var(--border);
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--error);
+  font-weight: 600;
+}
+
+.app-version { text-align: center; font-size: 0.72rem; color: var(--text-muted); padding: 1rem; }

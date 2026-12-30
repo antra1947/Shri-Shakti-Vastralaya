@@ -1,0 +1,50 @@
+.review-page { background: var(--cream); }
+.review-form { padding: 1rem; display: flex; flex-direction: column; gap: 0; }
+.form-section { background: var(--white); border-radius: var(--radius-md); padding: 1.25rem; margin-bottom: 0.75rem; }
+.form-section-title { font-size: 0.9rem; font-weight: 700; color: var(--text-primary); margin-bottom: 1rem; }
+.form-hint { font-size: 0.72rem; color: var(--text-muted); margin-top: 0.25rem; }
+
+.floor-select-wrap { display: flex; flex-direction: column; gap: 0.5rem; }
+.floor-option {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition);
+}
+.floor-option.selected { border-color: var(--maroon); background: var(--ivory); }
+.floor-option input { display: none; }
+.floor-option > div { display: flex; align-items: center; gap: 0.75rem; }
+.floor-opt-emoji { font-size: 1.5rem; }
+.floor-opt-name { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
+.floor-opt-sub { font-size: 0.75rem; color: var(--text-muted); }
+
+.star-selector { display: flex; gap: 0.4rem; justify-content: center; padding: 0.5rem 0; }
+.star-btn { background: none; border: none; cursor: pointer; padding: 0.25rem; transition: transform var(--transition); }
+.star-btn:hover { transform: scale(1.15); }
+.rating-label { text-align: center; font-size: 1rem; font-weight: 700; color: var(--gold); margin-top: 0.5rem; }
+
+.review-note { background: var(--ivory); border-radius: var(--radius-sm); padding: 0.75rem; margin-bottom: 0.75rem; }
+.review-note p { font-size: 0.82rem; color: var(--text-muted); }
+
+.review-submitted { text-align: center; padding: 2rem 1.5rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.review-submitted h2 { font-family: var(--font-heading); font-size: 1.5rem; color: var(--success); }
+.review-submitted p { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; }
+
+.google-review-box {
+  background: linear-gradient(135deg, #FFF9C4, #FFF3CD);
+  border: 2px solid #F59E0B;
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+  width: 100%;
+}
+.google-review-title { font-size: 1rem; font-weight: 700; color: #92400E; }
+.google-review-desc { font-size: 0.82rem; color: #78350F; line-height: 1.5; }

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: omi-bhaiya-ki-dukan-api
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/server.js
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://antra1947_db_user:xWl9GSk16Yrur7B8@cluster0.nypxxyy.mongodb.net/omibhaiyadukan?retryWrites=true&w=majority
+      - key: JWT_SECRET
+        value: OmiBhaiyaKiDukan_SuperSecretKey_2024_XYZ
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: NODE_ENV
+        value: production
+      - key: FRONTEND_URL
+        value: https://spectacular-clafoutis-cebdf5.netlify.app
+      - key: ADMIN_EMAIL
+        value: admin@omibhaiyadukan.com
+      - key: ADMIN_PASSWORD
+        value: Admin@2024

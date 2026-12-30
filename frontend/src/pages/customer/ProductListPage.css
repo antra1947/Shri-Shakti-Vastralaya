@@ -1,0 +1,129 @@
+.product-list-page { background: var(--cream); }
+
+.list-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.back-btn { background: none; border: none; cursor: pointer; color: var(--text-primary); padding: 0.25rem; display: flex; }
+.list-title-wrap { flex: 1; min-width: 0; }
+.list-title { font-size: 1rem; font-weight: 700; color: var(--text-primary); font-family: var(--font-heading); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-transform: capitalize; }
+.list-count { font-size: 0.75rem; color: var(--text-muted); }
+
+.filter-sort-bar {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 56px;
+  z-index: 9;
+}
+.filter-sort-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  background: var(--ivory);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition);
+  flex-shrink: 0;
+}
+.filter-sort-btn.active, .filter-sort-btn:hover { background: var(--maroon); color: white; border-color: var(--maroon); }
+
+.sort-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 1rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  z-index: 70;
+  min-width: 200px;
+  overflow: hidden;
+}
+.sort-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border);
+}
+.sort-option:last-child { border-bottom: none; }
+.sort-option.active { color: var(--maroon); font-weight: 600; background: var(--ivory); }
+.sort-check { color: var(--maroon); font-size: 1rem; }
+
+.product-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; padding: 0.75rem 1rem; }
+.product-list-view { display: flex; flex-direction: column; gap: 0.75rem; padding: 0.75rem 1rem; }
+.product-skeleton { height: 280px; border-radius: var(--radius-md); }
+
+.load-more-wrap { text-align: center; padding: 1.5rem; }
+.loading-more { display: flex; justify-content: center; padding: 1rem; }
+
+/* Filter panel */
+.filter-panel {
+  position: fixed;
+  inset: 0;
+  background: var(--cream);
+  z-index: 110;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.filter-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+.filter-header h3 { font-size: 1.1rem; color: var(--maroon); }
+.filter-header-actions { display: flex; align-items: center; gap: 0.75rem; }
+.filter-reset { font-size: 0.85rem; color: var(--maroon); background: none; border: none; cursor: pointer; font-weight: 600; }
+.filter-close { background: none; border: none; cursor: pointer; color: var(--text-secondary); }
+
+.filter-body { flex: 1; overflow-y: auto; padding: 1rem; }
+.filter-group { margin-bottom: 1.5rem; }
+.filter-group h4 { font-size: 0.9rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.65rem; }
+.filter-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.price-range-inputs { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
+.price-input-wrap {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--white);
+}
+.price-input-wrap span { padding: 0 0.5rem; color: var(--text-muted); font-size: 0.9rem; }
+.price-input-wrap input { border: none; padding: 0.5rem 0.5rem 0.5rem 0; min-height: auto; flex: 1; }
+.price-presets { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+.filter-toggle { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; cursor: pointer; }
+.filter-toggle input { width: auto; min-height: auto; }
+
+.filter-footer {
+  padding: 1rem;
+  background: var(--white);
+  border-top: 1px solid var(--border);
+}

@@ -1,0 +1,69 @@
+.store-page { background: var(--cream); }
+.store-map-section { padding: 1rem; }
+.map-frame {
+  background: linear-gradient(135deg, var(--ivory), var(--beige));
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
+.map-frame h3 { font-family: var(--font-heading); font-size: 1.1rem; color: var(--maroon); }
+.map-frame p { font-size: 0.85rem; color: var(--text-muted); }
+.map-note { font-size: 0.75rem; color: var(--text-muted); padding: 0.5rem; }
+
+.store-identity { margin: 0 1rem 0.75rem; padding: 1.25rem; }
+.store-title-block { display: flex; align-items: center; gap: 1rem; }
+.store-main-logo {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, var(--maroon), var(--maroon-light));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--gold-light);
+  font-family: 'Noto Sans Devanagari', serif;
+  flex-shrink: 0;
+}
+.store-main-name { font-family: var(--font-heading); font-size: 1.1rem; color: var(--maroon); }
+.store-tagline { font-size: 0.75rem; color: var(--text-muted); font-style: italic; margin-top: 0.1rem; }
+
+.floor-info-card { margin: 0 1rem 0.75rem; padding: 1.25rem; }
+.ground-card { border-left: 4px solid var(--maroon); }
+.first-card { border-left: 4px solid var(--gold); }
+.floor-info-header { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem; }
+.floor-emoji-lg { font-size: 1.75rem; }
+.floor-info-header h3 { font-family: var(--font-heading); font-size: 1rem; color: var(--text-primary); }
+.floor-floor-label { font-size: 0.72rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
+.floor-info-desc { font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 0.5rem; }
+.floor-info-owner { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.75rem; }
+.contact-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.contact-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all var(--transition);
+}
+.call-btn { background: var(--ivory); color: var(--maroon); border: 1px solid var(--border); }
+.whatsapp-contact { background: #DCFCE7; color: #15803D; }
+
+.store-hours-card { margin: 0 1rem 0.75rem; padding: 1.25rem; }
+.hours-header { display: flex; align-items: center; gap: 0.5rem; color: var(--maroon); margin-bottom: 0.75rem; }
+.hours-header h3 { font-size: 0.95rem; font-weight: 700; color: var(--text-primary); }
+.hours-row { display: flex; justify-content: space-between; padding: 0.4rem 0; border-bottom: 1px solid var(--border); font-size: 0.85rem; color: var(--text-secondary); }
+.hours-row:last-of-type { border-bottom: none; }
+.hours-note { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.5rem; }
+
+.address-info-card { margin: 0 1rem; padding: 1.25rem; display: flex; align-items: flex-start; gap: 0.75rem; }
+.address-info-title { font-size: 0.9rem; font-weight: 600; color: var(--text-primary); }
+.address-info-sub { font-size: 0.8rem; color: var(--text-muted); }

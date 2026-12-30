@@ -1,0 +1,36 @@
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.15);
+  border-radius: var(--radius-full);
+  padding: 2px 4px;
+  gap: 2px;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  color: rgba(255,255,255,0.75);
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.2rem 0.45rem;
+  border-radius: var(--radius-full);
+  transition: all var(--transition);
+  font-family: var(--font-body);
+  letter-spacing: 0.02em;
+}
+
+.lang-btn.active {
+  background: var(--gold);
+  color: var(--maroon-dark);
+}
+
+.lang-btn:hover:not(.active) {
+  color: white;
+}
+
+.lang-divider {
+  color: rgba(255,255,255,0.3);
+  font-size: 0.65rem;
+}

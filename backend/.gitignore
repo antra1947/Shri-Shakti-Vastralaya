@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+qrcodes/
+run_seed.js
+debug_server.js
+test_db.js
+seed_out.txt
+seed_err.txt
+product_count.txt
+check_count.js
